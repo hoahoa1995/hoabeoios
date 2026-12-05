@@ -25,10 +25,10 @@ Maintainer: hoabeo
 Installed-Size: 15896
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
 Filename: debs/com.hoabeo.hbtouch_0.1.0_iphoneos-arm64e.deb
-Size: 4375430
-MD5sum: 1c46d90f1a104f3273a9101d08113da6
-SHA1: 2688747d09131c37cab905bd9de8a33cc9230507
-SHA256: 4a28e0146e2e4e170676e59b617a73c306cb2611d11f26cb1651cd1c7c495d92
+Size: 4374480
+MD5sum: c87b7a4ade94014abbadbf773abf9d20
+SHA1: 076349f8fa87e9892d90bc7b006b0c6612d79ce5
+SHA256: f4d3df34247afe716dff25825fe0591b940917d1c242d9b20f0733bdbf16634e
 Section: Utilities
 Description: AutoTouch-like Lua automation: touch simulation, screen capture, color/image finding, script editor.
 Author: hoabeo
