@@ -35,16 +35,16 @@ Author: hoabeo
 Name: HBTouch
 
 Package: com.hoabeo.hbtouch18
-Version: 0.1.0
+Version: 0.2.0
 Architecture: iphoneos-arm64
 Maintainer: hoabeo
 Installed-Size: 10408
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
-Filename: debs/com.hoabeo.hbtouch18_0.1.0_iphoneos-arm64.deb
-Size: 3725842
-MD5sum: b2c24a8be91ccda8eb0252ef00d75609
-SHA1: 4fe8fe1a7b9f0d129969894ef775edb985b19a34
-SHA256: da67deadb6be95d7624c74950f1e3b44be747e205236a11b460c6f81131f1790
+Filename: debs/com.hoabeo.hbtouch18_0.2.0_iphoneos-arm64.deb
+Size: 3754446
+MD5sum: d2352cc2a30966ade9e84df6e1867632
+SHA1: 219c733e098d6cb945f0b5b36271c1b294a5fd56
+SHA256: e74f0ef073bedc4170178ce8ca7733cbec0f4fceb35465eab21b59ab1919dce7
 Section: Utilities
 Homepage: https://hoabeoios.online
 Description: Tự động hoá iOS bằng script Lua kiểu AutoTouch (rootless iOS 18)
