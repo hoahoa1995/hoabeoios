@@ -1,3 +1,23 @@
+Package: com.hoabeo.hbdevice
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: hoa <hoanguyencongvo@gmail.com>
+Installed-Size: 29836
+Pre-Depends: ellekit | mobilesubstrate
+Depends: ellekit | mobilesubstrate, rootless-compat, libsqlite3-1, sqlite3
+Conflicts: com.hoabeo.hbdevicesfr
+Replaces: com.hoabeo.hbdevicesfr
+Filename: debs/com.hoabeo.hbdevice-v5u-ios16-sysctl_0.1.0_iphoneos-arm64e.deb
+Size: 12514218
+MD5sum: 7129df46b94960a75b5f19697e3b709f
+SHA1: dbfdbd8e1cbcc133e5be96324f5e92d28b7dd759
+SHA256: 335c878f988ee7886d0c10681c7265788c90b514500176b20c1bd0c826405238
+Section: Tweaks
+Priority: optional
+Description: HBDevice
+Author: hoa <hoanguyencongvo@gmail.com>
+Name: HBDevice
+
 Package: com.hoabeo.hbtouch
 Version: 0.2.0
 Architecture: iphoneos-arm64
