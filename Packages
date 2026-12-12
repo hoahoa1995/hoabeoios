@@ -19,16 +19,16 @@ Author: hoa <hoanguyencongvo@gmail.com>
 Name: HBDevice
 
 Package: com.hoabeo.hbtouch
-Version: 0.2.0
+Version: 0.2.1
 Architecture: iphoneos-arm64e
 Maintainer: hoabeo
 Installed-Size: 15896
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
-Filename: debs/com.hoabeo.hbtouch_0.2.0_iphoneos-arm64e.deb
-Size: 4376040
-MD5sum: 0443da07139d14670066c8b5d4ec2967
-SHA1: 60888e26d717c806585b39e8810a8be9f6864080
-SHA256: 38079991f849ac0e3ef0d2804c34050304e655d82ce6de21f5b214e8ea081a80
+Filename: debs/com.hoabeo.hbtouch_0.2.1_iphoneos-arm64e.deb
+Size: 4376530
+MD5sum: 63c1c6f0afe2aa8e2ba0c18dfbaf2ec6
+SHA1: 2ff5b274bd8cba9933ceaa465cce554308b7e5a8
+SHA256: 882ec34d1d460d1a236f55fa61f7302fd247a45b717efe41939267dda33d6b50
 Section: Utilities
 Description: AutoTouch-like Lua automation: touch simulation, screen capture, color/image finding, script editor.
 Author: hoabeo
