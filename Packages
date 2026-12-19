@@ -18,6 +18,21 @@ Description: HBDevice
 Author: hoa <hoanguyencongvo@gmail.com>
 Name: HBDevice
 
+Package: com.hoabeo.hbfb
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: hoabeo
+Installed-Size: 284
+Filename: debs/com.hoabeo.hbfb_0.0.1_iphoneos-arm64e.deb
+Size: 47434
+MD5sum: 763a6c3db41753cf654c4802ff092d6e
+SHA1: f12eb66be495ee2032890eaa73a7c86195cbfc4f
+SHA256: 994d4a75bcfdbfa493b9659398b30d98e6c2c9cf7f8b9d53d2d726302535f522
+Section: Applications
+Description: HBFB manager app
+Author: hoabeo
+Name: HBFB
+
 Package: com.hoabeo.hbtouch
 Version: 0.2.1
 Architecture: iphoneos-arm64e
